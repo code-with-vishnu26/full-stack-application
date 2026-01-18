@@ -205,31 +205,6 @@ If you like this project please give me a star.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-<!-- ACKNOWLEDGEMENTS -->
-
-## 🙏 Acknowledgments <a name="acknowledgements"></a>
-
-> Inspired by...
-
-I would like to thank Kodigo because this boot camp is challenging me to learn programming.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- FAQ (optional) -->
-
-## ❓ FAQ (OPTIONAL) <a name="faq"></a>
-
-- **[Do I have to use Node.js version 16.9.0?]**
-
-  - [Yes, because some dependencies are not compatible with recent versions.]
-
-- **[Do I have to configure MongoDB?]**
-
-  - [Yes, specially if you want to have your data on the cloud. But you can also use Mongo Compass in case you want to have your data locally.]
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-<!-- LICENSE -->
 
 
 
