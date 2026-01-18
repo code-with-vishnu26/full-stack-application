@@ -231,9 +231,6 @@ I would like to thank Kodigo because this boot camp is challenging me to learn p
 
 <!-- LICENSE -->
 
-## 📝 License <a name="license"></a>
-
-This project is [MIT](./LICENSE) licensed.
 
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
